@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "Acme Health", "location": "Bengaluru, India", "industry": "Healthcare", "employees": 120, "founded": 2015 },
+  { "id": 2, "name": "FinEdge Solutions", "location": "Hyderabad, India", "industry": "Finance", "employees": 80, "founded": 2018 },
+  { "id": 3, "name": "GreenTech Labs", "location": "Pune, India", "industry": "Environmental", "employees": 45, "founded": 2020 },
+  { "id": 4, "name": "RetailLoop", "location": "Mumbai, India", "industry": "Retail", "employees": 300, "founded": 2010 },
+  { "id": 5, "name": "DataScale", "location": "Chennai, India", "industry": "Big Data", "employees": 200, "founded": 2013 },
+  { "id": 6, "name": "CloudWave", "location": "Bengaluru, India", "industry": "Cloud", "employees": 220, "founded": 2012 },
+  { "id": 7, "name": "Medix AI", "location": "Hyderabad, India", "industry": "Healthcare", "employees": 95, "founded": 2019 },
+  { "id": 8, "name": "EduSpark", "location": "Delhi, India", "industry": "Education", "employees": 30, "founded": 2021 },
+  { "id": 9, "name": "SafeDrive", "location": "Chennai, India", "industry": "Automotive", "employees": 150, "founded": 2011 },
+  { "id": 10, "name": "NeonApps", "location": "Bengaluru, India", "industry": "SaaS", "employees": 60, "founded": 2017 }
+]
